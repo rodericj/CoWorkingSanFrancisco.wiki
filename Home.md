@@ -25,6 +25,7 @@ Welcome to the CoWorkingSanFrancisco wiki!
 * The Vault http://www.thesfvault.com
  - Fidi/North Beach
  - $500/month (unconfirmed)
+ - Hello exposed brick
  - has been described as "bro", but I didn't feel that 
 
 * Runway http://runway.is
