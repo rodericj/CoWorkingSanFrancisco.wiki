@@ -14,3 +14,18 @@ Welcome to the CoWorkingSanFrancisco wiki!
  - closer to the ballpark
  - comes with awesome meals super bonus
  - $835pp
+
+* Workshop Cafe http://www.workshopcafe.com
+ - 2 blocks north of Montgomery Bart
+ - Actually a pay per hour cafe with desks, offices, standup desks, couches, fast wifi and coffee
+ - $2/hour
+
+* Next Space
+
+* The Vault http://www.thesfvault.com
+ - Fidi/North Beach
+ - $500/month (unconfirmed)
+ - has been described as "bro", but I didn't feel that 
+
+* Runway http://runway.is
+ - Same office as Square/Uber
