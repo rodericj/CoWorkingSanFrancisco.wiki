@@ -13,4 +13,4 @@ Welcome to the CoWorkingSanFrancisco wiki!
 * Hattery http://hattery.com
  - closer to the ballpark
  - comes with awesome meals super bonus
- - $700pp
+ - $835pp
