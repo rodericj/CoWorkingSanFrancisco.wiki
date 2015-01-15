@@ -20,13 +20,17 @@ Welcome to the CoWorkingSanFrancisco wiki!
  - Actually a pay per hour cafe with desks, offices, standup desks, couches, fast wifi and coffee
  - $2/hour
 
-* Next Space
+* Next Space http://nextspace.us/nextspace-san-francisco/
+ - 3 locations: 2nd and market, 1 Hallidie (Union Square), Potrero Hill (near whole foods)
+ - Multi tier pricing for 2nd and market location: Mailbox (limited access $60), Cafe ($375 or cheaper the more you commit to), Workstation ($635 or cheaper), Office ($1300)
+    - 1 Hallidie seems slightly cheaper for most levels
+    - Potrero cheaper still (except for office membership $1920!!!)
 
 * The Vault http://www.thesfvault.com
  - Fidi/North Beach
  - $500/month (unconfirmed)
  - Hello exposed brick
- - has been described as "bro", but I didn't feel that 
+ - has been described as "bro", but I didn't feel that when I saw it. "Sales calls for days" as it were.
 
 * Runway http://runway.is
  - Same office as Square/Uber
