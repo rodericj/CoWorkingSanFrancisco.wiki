@@ -37,3 +37,7 @@ Welcome to the CoWorkingSanFrancisco wiki!
 
 * Sandbox Suites http://www.sandboxsuites.com
  - several locations: Soma, Union Square, South Park (plus Berkeley and Palo Alto)
+
+* Galvanize http://www.galvanize.it/locations/#san-francisco-soma
+ - around 1st and Howard
+ - $499 for a seat $599 for a desk (but seats 1-4!?!?!)
