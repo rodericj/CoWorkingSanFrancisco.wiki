@@ -15,6 +15,11 @@ Welcome to the CoWorkingSanFrancisco wiki!
  - comes with awesome meals super bonus
  - $835pp
 
+* Citizen Space http://citizenspace.us
+ - 2nd and harrison
+ - up to $350-$425/month
+ - Seems like it is mostly shared desks
+
 * Workshop Cafe http://www.workshopcafe.com
  - 2 blocks north of Montgomery Bart
  - Actually a pay per hour cafe with desks, offices, standup desks, couches, fast wifi and coffee
