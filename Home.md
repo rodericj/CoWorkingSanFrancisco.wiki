@@ -44,5 +44,8 @@ Welcome to the CoWorkingSanFrancisco wiki!
  - several locations: Soma, Union Square, South Park (plus Berkeley and Palo Alto)
 
 * Galvanize http://www.galvanize.it/locations/#san-francisco-soma
- - around 1st and Howard
- - $499 for a seat $599 for a desk (but seats 1-4!?!?!)
+ - 44 Tehama St. (around 1st and Howard)
+ - Sightglass Cafe, Roof Deck, and Speakeasy
+ - $449 Unreserved Desk 
+ - $599 Reserved Desk
+ - Suites Available 
